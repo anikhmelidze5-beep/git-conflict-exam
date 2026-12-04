@@ -1,4 +1,2 @@
-const settings = {
-appName:"MyApp",
-port: 3000, theme:"light" };
+const settings = {appName: "MyApp", port: 5000, theme: "NoLight" };
 module.exports = settings;
